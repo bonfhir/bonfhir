@@ -314,7 +314,7 @@ function HowCanWeHelp() {
               title: "Product Studio",
               text: "Building complex clinical workflows or digital health apps? Our team of expert designers and engineers can help.",
               link: {
-                href: "mailto:sales@alleycorpnord.com?subject=bonFHIR%20inquiry",
+                href: "https://tobogganlabs.com/en/contact",
                 title: "Contact Us",
               },
             },
@@ -358,9 +358,9 @@ function Footer() {
       <SvgBonfhir />
       <p>
         BonFHIR is an open source project by{" "}
-        <a href={"https://alleycorpnord.com"}>AlleyCorp Nord</a>, initially
-        built to support <a href={"https://alleycorp.com"}>Alley Corp</a>{" "}
-        portfolio companies.
+        <a href={"https://tobogganlabs.com"}>Toboggan Labs</a>, initially built
+        to support <a href={"https://alleycorp.com"}>Alley Corp</a> portfolio
+        companies.
       </p>
       <a
         className={styles.youtube}

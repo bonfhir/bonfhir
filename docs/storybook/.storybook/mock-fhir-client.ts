@@ -30,10 +30,10 @@ export const mockClient = {
             "http://localhost:8103/fhir/R4/Organization/b503ddcc-00ee-4911-a259-bcedd90231c5",
           resource: {
             resourceType: "Organization",
-            name: "AlleyCorpNord",
+            name: "Toboggan Labs",
             text: {
               status: "generated",
-              div: '<div xmlns="http://www.w3.org/1999/xhtml"><ul><li><span>Name: </span>AlleyCorpNord</li></ul></div>',
+              div: '<div xmlns="http://www.w3.org/1999/xhtml"><ul><li><span>Name: </span>Toboggan Labs</li></ul></div>',
             },
             id: "b503ddcc-00ee-4911-a259-bcedd90231c5",
             meta: {
