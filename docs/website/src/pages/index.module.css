@@ -452,6 +452,11 @@ p {
       row-gap: 3rem;
     }
   }
+
+  .tobogganLabsLogo {
+    width: 206px;
+    height: 70px;
+  }
 }
 
 /* Footer section */

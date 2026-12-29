@@ -66,7 +66,7 @@ const config = {
       announcementBar: {
         id: "consult_with_us",
         content:
-          'We are launching a new service to help you with your FHIR data modeling. <a target="_blank" rel="noopener noreferrer" href="https://calendly.com/acn-fhir">Book a consultation</a> with us!',
+          'We are launching a new service to help you with your FHIR data modeling. <a href="/contact">Get in touch</a> to learn more!',
         backgroundColor: "#fafbfc",
         textColor: "#091E42",
         isCloseable: true,
