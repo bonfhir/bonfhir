@@ -7,7 +7,7 @@ import SvgComputerBooks from "@site/static/img/home/computer_books.svg";
 import SvgComputerDevices from "@site/static/img/home/computer_devices.svg";
 import SvgBrowserSlider from "@site/static/img/home/browser-slider.svg";
 import SvgBattery from "@site/static/img/home/battery.svg";
-import SvgAcn from "@site/static/img/home/acn_logo.svg";
+import SvgTobogganLabs from "@site/static/img/home/toboggan_labs_logo.svg";
 import SvgEnsage from "@site/static/img/home/ensage_logo.svg";
 import PngChamber from "@site/static/img/home/chamber_logo.png";
 import SvgBonfhir from "@site/static/img/bonfhir_logo.svg";
@@ -100,14 +100,9 @@ function PresentationSection({
           <p>{text}</p>
           {link && (
             <div className={styles.presentationSectionCTA}>
-              <a
-                href={link.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={classnames([styles.ctaButton])}
-              >
+              <Link to={link.href} className={classnames([styles.ctaButton])}>
                 {link.title}
-              </a>
+              </Link>
             </div>
           )}
         </div>
@@ -314,7 +309,7 @@ function HowCanWeHelp() {
               title: "Product Studio",
               text: "Building complex clinical workflows or digital health apps? Our team of expert designers and engineers can help.",
               link: {
-                href: "mailto:sales@alleycorpnord.com?subject=bonFHIR%20inquiry",
+                href: "https://tobogganlabs.com/en/contact",
                 title: "Contact Us",
               },
             },
@@ -323,8 +318,8 @@ function HowCanWeHelp() {
               title: "Consulting",
               text: "Need a second pair of eyes on your healthcare data model? Talk to the experts behind BonFHIR.",
               link: {
-                href: "https://calendly.com/acn-fhir",
-                title: "Book a Call",
+                href: "/contact",
+                title: "Get in Touch",
               },
             },
           ]}
@@ -343,7 +338,11 @@ function UsedBy() {
       >
         <h1>Used by</h1>
         <div className={styles.usedByLogos}>
-          <SvgAcn />
+          <SvgTobogganLabs
+            role="img"
+            aria-label="Toboggan Labs"
+            className={styles.tobogganLabsLogo}
+          />
           <SvgEnsage />
           <img src={PngChamber} alt="Chamber" />
         </div>
@@ -358,9 +357,9 @@ function Footer() {
       <SvgBonfhir />
       <p>
         BonFHIR is an open source project by{" "}
-        <a href={"https://alleycorpnord.com"}>AlleyCorp Nord</a>, initially
-        built to support <a href={"https://alleycorp.com"}>Alley Corp</a>{" "}
-        portfolio companies.
+        <a href={"https://tobogganlabs.com"}>Toboggan Labs</a>, initially built
+        to support <a href={"https://alleycorp.com"}>Alley Corp</a> portfolio
+        companies.
       </p>
       <a
         className={styles.youtube}
